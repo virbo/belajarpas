@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BelajarPas — Kuis Gaya Belajar untuk Siswa SMA & Mahasiswa</title>
+  <meta name="description" content="Temukan gaya belajar terbaikmu (Visual, Auditori, atau Kinestetik) hanya dalam 2 menit lewat 8 pertanyaan singkat bersama BelajarPas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand" id="nav-logo" aria-label="BelajarPas Beranda">
+        <span class="brand-mark">BP</span>
+        <span class="brand-name">BelajarPas</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#masalah" class="nav-link">Masalah</a>
+        <a href="#manfaat" class="nav-link">Manfaat</a>
+        <a href="#cara-kerja" class="nav-link">Cara Kerja</a>
+      </nav>
+      <button type="button" class="btn btn-primary btn-sm" data-action="start-quiz">
+        Mulai Kuis
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. LANDING PAGE VIEW (3B) ==================== -->
+    <section id="landing-view" class="view active">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="pill-badge">Untuk Siswa SMA &amp; Mahasiswa • Gratis 2 Menit</span>
+            <h1>Belajar Lebih Efektif Mulai dari Kenali Gaya Belajarmu</h1>
+            <p class="hero-subtitle">
+              Sering belajar berjam-jam tapi materi cepat lupa? Bisa jadi metode belajarmu belum cocok dengan cara otakmu menyerap informasi. Ikuti 8 pertanyaan singkat di BelajarPas dan dapatkan tips belajar yang pas untukmu.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-action="start-quiz">
+                Mulai Kuis Gratis
+                <span aria-hidden="true">→</span>
+              </button>
+              <a href="#cara-kerja" class="btn btn-ghost btn-lg">Lihat Cara Kerja</a>
+            </div>
+            <p class="hero-note">Tanpa login • Hanya 8 pertanyaan • Hasil &amp; tips instan</p>
+          </div>
+
+          <div class="hero-preview" aria-hidden="true">
+            <div class="preview-card">
+              <div class="preview-header">
+                <span class="preview-dot"></span>
+                <span>Contoh Hasil BelajarPas</span>
+              </div>
+              <div class="preview-badge">Tipe Visual</div>
+              <h3>Belajar Lewat Penglihatan</h3>
+              <p>Kamu paling cepat paham saat materi dirangkum dengan mind map, warna, dan diagram.</p>
+              <div class="preview-bars">
+                <div class="preview-bar-row">
+                  <span>Visual</span>
+                  <div class="bar-track"><div class="bar-fill visual" style="width: 63%"></div></div>
+                  <span>63%</span>
+                </div>
+                <div class="preview-bar-row">
+                  <span>Auditori</span>
+                  <div class="bar-track"><div class="bar-fill auditori" style="width: 25%"></div></div>
+                  <span>25%</span>
+                </div>
+                <div class="preview-bar-row">
+                  <span>Kinestetik</span>
+                  <div class="bar-track"><div class="bar-fill kinestetik" style="width: 12%"></div></div>
+                  <span>12%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem Section -->
+      <section id="masalah" class="section section-muted">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Masalah Umum</span>
+            <h2>Kenapa Usaha Belajarmu Sering Terasa Berat?</h2>
+            <p>Banyak pelajar dan mahasiswa menghabiskan waktu lama di depan buku, tapi hasilnya belum maksimal.</p>
+          </div>
+          <div class="cards-grid cols-3">
+            <article class="info-card">
+              <div class="card-icon">⏳</div>
+              <h3>Belajar Lama Tapi Cepat Lupa</h3>
+              <p>Sudah membaca bab berulang kali semalaman, tetapi saat ujian materi terasa menguap begitu saja.</p>
+            </article>
+            <article class="info-card">
+              <div class="card-icon">📋</div>
+              <h3>Ikut-Ikutan Cara Teman</h3>
+              <p>Mencoba mencatat rapi atau belajar kelompok seperti teman, padahal cara serap otak tiap orang berbeda.</p>
+            </article>
+            <article class="info-card">
+              <div class="card-icon">😵</div>
+              <h3>Mudah Hilang Fokus</h3>
+              <p>Cepat bosan dan terdistraksi karena format belajar yang kamu pakai tidak sesuai dengan preferensi alaminmu.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits Section -->
+      <section id="manfaat" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Manfaat BelajarPas</span>
+            <h2>Apa yang Kamu Dapatkan dalam 2 Menit?</h2>
+            <p>Ringkas, praktis, dan langsung bisa kamu terapkan untuk persiapan UTBK, ujian sekolah, maupun kuliah.</p>
+          </div>
+          <div class="cards-grid cols-3">
+            <article class="info-card accent-top">
+              <div class="card-icon">🎯</div>
+              <h3>Kenali Gaya Belajar Dominan</h3>
+              <p>Ketahui apakah kamu cenderung <strong>Visual</strong>, <strong>Auditori</strong>, atau <strong>Kinestetik</strong> lengkap dengan persentase kecenderungannya.</p>
+            </article>
+            <article class="info-card accent-top">
+              <div class="card-icon">💡</div>
+              <h3>Tips Belajar Siap Pakai</h3>
+              <p>Bukan sekadar label, kamu langsung mendapat 4 rekomendasi strategi belajar praktis sesuai tipemu.</p>
+            </article>
+            <article class="info-card accent-top">
+              <div class="card-icon">⚡</div>
+              <h3>Hemat Waktu Persiapan</h3>
+              <p>Fokus pada metode yang terbukti paling cepat membuatmu paham sehingga waktu belajar lebih efisien.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section id="cara-kerja" class="section section-muted">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Cara Kerja</span>
+            <h2>Tiga Langkah Mudah Menemukan Gaya Belajarmu</h2>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">1</span>
+              <h3>Jawab 8 Pertanyaan</h3>
+              <p>Pilih jawaban yang paling menggambarkan kebiasaan belajarmu sehari-hari di sekolah atau kampus.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">2</span>
+              <h3>Isi Nama &amp; Email</h3>
+              <p>Masukkan nama panggilan dan email aktifmu (simulasi) sebelum membuka halaman hasil.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">3</span>
+              <h3>Lihat Hasil &amp; Tips</h3>
+              <p>Dapatkan analisis gaya belajar dominan beserta tips belajar yang bisa langsung dipraktikkan hari ini.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learning Styles Preview -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">3 Tipe Gaya Belajar</span>
+            <h2>Mana yang Paling Mirip Denganmu?</h2>
+          </div>
+          <div class="cards-grid cols-3">
+            <article class="style-overview visual">
+              <h3>Visual</h3>
+              <p>Mengandalkan penglihatan: diagram, mind map, video, dan catatan berwarna.</p>
+            </article>
+            <article class="style-overview auditori">
+              <h3>Auditori</h3>
+              <p>Mengandalkan pendengaran: diskusi, penjelasan lisan, podcast, dan membaca keras.</p>
+            </article>
+            <article class="style-overview kinestetik">
+              <h3>Kinestetik</h3>
+              <p>Mengandalkan praktik &amp; gerak: latihan soal langsung, simulasi, dan eksperimen.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="cta-banner">
+        <div class="container cta-banner-inner">
+          <div>
+            <h2>Siap Menemukan Cara Belajar Terbaikmu?</h2>
+            <p>Cuma butuh sekitar 2 menit untuk menjawab 8 pertanyaan sederhana.</p>
+          </div>
+          <button type="button" class="btn btn-light btn-lg" data-action="start-quiz">
+            Mulai Kuis Sekarang →
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 2. QUIZ VIEW (3A) ==================== -->
+    <section id="quiz-view" class="view" aria-hidden="true">
+      <div class="container container-narrow">
+        <div class="quiz-card">
+          <div class="quiz-top">
+            <button type="button" class="text-btn" id="quiz-back-home">← Kembali ke Beranda</button>
+            <span class="quiz-counter" id="quiz-counter">Pertanyaan 1 dari 8</span>
+          </div>
+
+          <div class="progress-wrapper" aria-label="Progres kuis">
+            <div class="progress-track">
+              <div class="progress-fill" id="quiz-progress-fill" style="width: 12.5%"></div>
+            </div>
+          </div>
+
+          <h2 class="quiz-question" id="quiz-question">Memuat pertanyaan...</h2>
+
+          <div class="options-list" id="quiz-options" role="radiogroup" aria-labelledby="quiz-question">
+            <!-- Opsi di-render oleh app.js -->
+          </div>
+
+          <div class="quiz-footer">
+            <button type="button" class="btn btn-ghost" id="quiz-prev-btn" disabled>
+              ← Sebelumnya
+            </button>
+            <span class="quiz-hint">Pilih salah satu jawaban untuk melanjutkan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. LEAD FORM VIEW (3A) ==================== -->
+    <section id="lead-view" class="view" aria-hidden="true">
+      <div class="container container-narrow">
+        <div class="quiz-card lead-card">
+          <span class="pill-badge">1 Langkah Terakhir!</span>
+          <h2>Hasil Kuis Gaya Belajarmu Sudah Siap</h2>
+          <p class="lead-subtitle">
+            Masukkan nama dan emailmu di bawah ini untuk melihat profil gaya belajar dan tips belajar yang paling cocok untukmu.
+          </p>
+
+          <form id="lead-form" novalidate>
+            <div class="form-group">
+              <label for="lead-name">Nama Lengkap / Panggilan</label>
+              <input
+                type="text"
+                id="lead-name"
+                name="name"
+                placeholder="Contoh: Raka Pratama"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="lead-email">Alamat Email</label>
+              <input
+                type="email"
+                id="lead-email"
+                name="email"
+                placeholder="Contoh: raka@email.com"
+                autocomplete="email"
+                required
+              />
+              <span class="field-error" id="email-error"></span>
+            </div>
+
+            <p class="dummy-notice">
+              Catatan: Formulir ini bersifat simulasi (dummy). Data nama dan email hanya digunakan untuk menampilkan hasil di layar dan tidak disimpan ke server atau database.
+            </p>
+
+            <div class="lead-actions">
+              <button type="button" class="btn btn-ghost" id="lead-back-btn">
+                ← Kembali ke Soal
+              </button>
+              <button type="submit" class="btn btn-primary btn-lg">
+                Lihat Hasil Saya →
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. RESULT VIEW (3A) ==================== -->
+    <section id="result-view" class="view" aria-hidden="true">
+      <div class="container container-narrow">
+        <div class="result-card">
+          <div class="result-header">
+            <p class="result-greeting" id="result-greeting">Halo!</p>
+            <span class="result-badge" id="result-badge">Gaya Belajar</span>
+            <h2 class="result-title" id="result-title">Tipe Visual</h2>
+            <p class="result-summary" id="result-summary"></p>
+          </div>
+
+          <div class="result-breakdown">
+            <h3>Rincian Kecenderungan Gaya Belajar</h3>
+            <div id="result-bars" class="preview-bars">
+              <!-- Bar skor di-render oleh app.js -->
+            </div>
+          </div>
+
+          <div class="result-tips">
+            <h3>Tips Belajar Khusus Untukmu</h3>
+            <ul id="result-tips-list" class="tips-list">
+              <!-- Tips di-render oleh app.js -->
+            </ul>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="retake-quiz-btn">
+              Ulangi Kuis
+            </button>
+            <button type="button" class="btn btn-ghost" id="result-home-btn">
+              Kembali ke Beranda
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>BelajarPas</strong> — Kuis Gaya Belajar untuk Siswa SMA &amp; Mahasiswa (Produk Simulasi).</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
